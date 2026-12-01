@@ -1,0 +1,360 @@
+{
+  "disease": "breast_cancer",
+  "model": "logistic_regression",
+  "model_display_name": "Logistic Regression",
+  "threshold": 0.303820399510174,
+  "threshold_strategy": "maximise Youden's J (sensitivity + specificity \u2212 1) on out-of-fold training predictions",
+  "dataset": {
+    "rows": 569,
+    "features": 30,
+    "positive_rate": 0.3726,
+    "missing_cells": 0,
+    "train_rows": 455,
+    "test_rows": 114
+  },
+  "test": {
+    "at_tuned_threshold": {
+      "threshold": 0.3038,
+      "roc_auc": 0.996031746031746,
+      "pr_auc": 0.994273631904294,
+      "brier": 0.021229864614705874,
+      "accuracy": 0.9824561403508771,
+      "balanced_accuracy": 0.9811507936507937,
+      "precision": 0.9761904761904762,
+      "recall": 0.9761904761904762,
+      "specificity": 0.9861111111111112,
+      "f1": 0.9761904761904762,
+      "mcc": 0.9623015873015873,
+      "confusion_matrix": {
+        "tn": 71,
+        "fp": 1,
+        "fn": 1,
+        "tp": 41
+      },
+      "n": 114
+    },
+    "at_0_5": {
+      "threshold": 0.5,
+      "roc_auc": 0.996031746031746,
+      "pr_auc": 0.994273631904294,
+      "brier": 0.021229864614705874,
+      "accuracy": 0.9649122807017544,
+      "balanced_accuracy": 0.9573412698412699,
+      "precision": 0.975,
+      "recall": 0.9285714285714286,
+      "specificity": 0.9861111111111112,
+      "f1": 0.9512195121951219,
+      "mcc": 0.9245181185940877,
+      "confusion_matrix": {
+        "tn": 71,
+        "fp": 1,
+        "fn": 3,
+        "tp": 39
+      },
+      "n": 114
+    },
+    "roc_auc_95ci": [
+      0.986237937668293,
+      1.0
+    ]
+  },
+  "cross_validation": {
+    "cv_roc_auc_mean": 0.9957688338493291,
+    "cv_roc_auc_std": 0.004665698474904977,
+    "cv_pr_auc_mean": 0.9949413585778274,
+    "cv_pr_auc_std": 0.004587868006333671,
+    "cv_f1_mean": 0.9640480895915677,
+    "cv_f1_std": 0.020700447685741707,
+    "cv_balanced_accuracy_mean": 0.9694530443756448,
+    "cv_balanced_accuracy_std": 0.018653518404787583,
+    "cv_brier_mean": 0.019072472507372155,
+    "cv_brier_std": 0.006319275485112208
+  },
+  "leaderboard": [
+    {
+      "model": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "cv_roc_auc_mean": 0.9957688338493291,
+      "cv_roc_auc_std": 0.004665698474904977,
+      "cv_pr_auc_mean": 0.9949413585778274,
+      "cv_pr_auc_std": 0.004587868006333671,
+      "cv_f1_mean": 0.9640480895915677,
+      "cv_f1_std": 0.020700447685741707,
+      "cv_balanced_accuracy_mean": 0.9694530443756448,
+      "cv_balanced_accuracy_std": 0.018653518404787583,
+      "cv_brier_mean": 0.019072472507372155,
+      "cv_brier_std": 0.006319275485112208,
+      "test_roc_auc": 0.996031746031746,
+      "best_params": {
+        "C": 0.9846738873614566,
+        "class_weight": null
+      },
+      "search_seconds": 0.4
+    },
+    {
+      "model": "svm",
+      "display_name": "SVM (RBF kernel)",
+      "cv_roc_auc_mean": 0.9954592363261094,
+      "cv_roc_auc_std": 0.006280752963757642,
+      "cv_pr_auc_mean": 0.9953624815025425,
+      "cv_pr_auc_std": 0.005016823930791716,
+      "cv_f1_mean": 0.9577173682331717,
+      "cv_f1_std": 0.012518802432051264,
+      "cv_balanced_accuracy_mean": 0.9635706914344684,
+      "cv_balanced_accuracy_std": 0.01475188791765035,
+      "cv_brier_mean": 0.019257948834355727,
+      "cv_brier_std": 0.005128156486434859,
+      "test_roc_auc": 0.9966931216931217,
+      "best_params": {
+        "estimator__C": 13.826232179369875,
+        "estimator__class_weight": null,
+        "estimator__gamma": 0.003387255565852149
+      },
+      "search_seconds": 0.8
+    },
+    {
+      "model": "random_forest",
+      "display_name": "Random Forest",
+      "cv_roc_auc_mean": 0.9892672858617132,
+      "cv_roc_auc_std": 0.004833865192417111,
+      "cv_pr_auc_mean": 0.9868313162099638,
+      "cv_pr_auc_std": 0.004571585228823876,
+      "cv_f1_mean": 0.9387538223193419,
+      "cv_f1_std": 0.02551349585701511,
+      "cv_balanced_accuracy_mean": 0.9524767801857585,
+      "cv_balanced_accuracy_std": 0.020629125188428837,
+      "cv_brier_mean": 0.03726630609361258,
+      "cv_brier_std": 0.007517253214578704,
+      "test_roc_auc": 0.9973544973544973,
+      "best_params": {
+        "class_weight": "balanced",
+        "max_depth": 6,
+        "max_features": "log2",
+        "min_samples_leaf": 4,
+        "n_estimators": 291
+      },
+      "search_seconds": 10.0
+    },
+    {
+      "model": "xgboost",
+      "display_name": "XGBoost",
+      "cv_roc_auc_mean": 0.9946336429308567,
+      "cv_roc_auc_std": 0.004622125010641607,
+      "cv_pr_auc_mean": 0.9926282849501789,
+      "cv_pr_auc_std": 0.006032701694186035,
+      "cv_f1_mean": 0.9553090164152499,
+      "cv_f1_std": 0.03392098498654362,
+      "cv_balanced_accuracy_mean": 0.9618163054695563,
+      "cv_balanced_accuracy_std": 0.026310224223851087,
+      "cv_brier_mean": 0.02224776353687048,
+      "cv_brier_std": 0.011784423442038073,
+      "test_roc_auc": 0.9897486772486772,
+      "best_params": {
+        "colsample_bytree": 0.7903433107182274,
+        "gamma": 0.7445655331234862,
+        "learning_rate": 0.2447321863932166,
+        "max_depth": 2,
+        "min_child_weight": 2,
+        "n_estimators": 483,
+        "reg_lambda": 0.08243119219150694,
+        "subsample": 0.7942455014344907
+      },
+      "search_seconds": 1.5
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "worst_symmetry",
+      "label": "Symmetry (worst)",
+      "importance_mean": 0.009837962962962993,
+      "importance_std": 0.0026265753976643957
+    },
+    {
+      "feature": "worst_texture",
+      "label": "Texture (worst)",
+      "importance_mean": 0.008680555555555558,
+      "importance_std": 0.004132771081332668
+    },
+    {
+      "feature": "worst_concavity",
+      "label": "Concavity (worst)",
+      "importance_mean": 0.007787698412698435,
+      "importance_std": 0.002660907118311724
+    },
+    {
+      "feature": "worst_concave_points",
+      "label": "Concave points (worst)",
+      "importance_mean": 0.0028935185185185288,
+      "importance_std": 0.0015435543045971938
+    },
+    {
+      "feature": "mean_concave_points",
+      "label": "Concave points (mean)",
+      "importance_mean": 0.0028769841269841332,
+      "importance_std": 0.002345553654273187
+    },
+    {
+      "feature": "mean_concavity",
+      "label": "Concavity (mean)",
+      "importance_mean": 0.0026124338624338773,
+      "importance_std": 0.0017835696508150527
+    },
+    {
+      "feature": "worst_radius",
+      "label": "Radius (worst)",
+      "importance_mean": 0.002215608465608465,
+      "importance_std": 0.001781115477446444
+    },
+    {
+      "feature": "worst_area",
+      "label": "Area (worst)",
+      "importance_mean": 0.0017030423280423423,
+      "importance_std": 0.0015055378385791273
+    },
+    {
+      "feature": "se_texture",
+      "label": "Texture (SE)",
+      "importance_mean": 0.001471560846560871,
+      "importance_std": 0.0008132164436083284
+    },
+    {
+      "feature": "worst_perimeter",
+      "label": "Perimeter (worst)",
+      "importance_mean": 0.001438492063492075,
+      "importance_std": 0.0014272350389921602
+    },
+    {
+      "feature": "worst_smoothness",
+      "label": "Smoothness (worst)",
+      "importance_mean": 0.0008928571428571507,
+      "importance_std": 0.0007176764025862987
+    },
+    {
+      "feature": "se_radius",
+      "label": "Radius (SE)",
+      "importance_mean": 0.0008763227513227557,
+      "importance_std": 0.0022263789976042126
+    },
+    {
+      "feature": "mean_smoothness",
+      "label": "Smoothness (mean)",
+      "importance_mean": 0.00024801587301589436,
+      "importance_std": 0.0006435681367734318
+    },
+    {
+      "feature": "se_concave_points",
+      "label": "Concave points (SE)",
+      "importance_mean": 0.00018187830687832474,
+      "importance_std": 0.0011285857768903171
+    },
+    {
+      "feature": "se_area",
+      "label": "Area (SE)",
+      "importance_mean": 0.00014880952380951217,
+      "importance_std": 0.001357331555257304
+    },
+    {
+      "feature": "mean_perimeter",
+      "label": "Perimeter (mean)",
+      "importance_mean": 9.920634920636551e-05,
+      "importance_std": 0.0006944444444444502
+    },
+    {
+      "feature": "se_compactness",
+      "label": "Compactness (SE)",
+      "importance_mean": 8.267195767197588e-05,
+      "importance_std": 0.001795714089088572
+    },
+    {
+      "feature": "se_symmetry",
+      "label": "Symmetry (SE)",
+      "importance_mean": 8.267195767196478e-05,
+      "importance_std": 0.00057157361168792
+    },
+    {
+      "feature": "se_fractal_dimension",
+      "label": "Fractal dimension (SE)",
+      "importance_mean": 6.613756613759181e-05,
+      "importance_std": 0.0015283359799327064
+    },
+    {
+      "feature": "mean_area",
+      "label": "Area (mean)",
+      "importance_mean": 3.3068783068807005e-05,
+      "importance_std": 0.00072374565569574
+    },
+    {
+      "feature": "worst_fractal_dimension",
+      "label": "Fractal dimension (worst)",
+      "importance_mean": 1.6534391534395178e-05,
+      "importance_std": 7.207174179136299e-05
+    },
+    {
+      "feature": "mean_radius",
+      "label": "Radius (mean)",
+      "importance_mean": 2.2204460492503132e-17,
+      "importance_std": 0.0007092463819288006
+    },
+    {
+      "feature": "se_perimeter",
+      "label": "Perimeter (SE)",
+      "importance_mean": -5.551115123125783e-18,
+      "importance_std": 0.001276472160424519
+    },
+    {
+      "feature": "se_concavity",
+      "label": "Concavity (SE)",
+      "importance_mean": -0.0001322751322751392,
+      "importance_std": 0.00019282248329516847
+    },
+    {
+      "feature": "mean_symmetry",
+      "label": "Symmetry (mean)",
+      "importance_mean": -0.0001984126984126866,
+      "importance_std": 0.0005058551104754519
+    },
+    {
+      "feature": "mean_fractal_dimension",
+      "label": "Fractal dimension (mean)",
+      "importance_mean": -0.00033068783068781473,
+      "importance_std": 0.00025614969220945567
+    },
+    {
+      "feature": "se_smoothness",
+      "label": "Smoothness (SE)",
+      "importance_mean": -0.0004629629629629206,
+      "importance_std": 0.0007046056796515224
+    },
+    {
+      "feature": "worst_compactness",
+      "label": "Compactness (worst)",
+      "importance_mean": -0.0010747354497354033,
+      "importance_std": 0.0004661994768476198
+    },
+    {
+      "feature": "mean_texture",
+      "label": "Texture (mean)",
+      "importance_mean": -0.0012400793650793607,
+      "importance_std": 0.0013549124268436414
+    },
+    {
+      "feature": "mean_compactness",
+      "label": "Compactness (mean)",
+      "importance_mean": -0.0012566137566137393,
+      "importance_std": 0.0008073118793474799
+    }
+  ],
+  "config": {
+    "n_iter": 40,
+    "cv_folds": 5,
+    "test_size": 0.2,
+    "random_state": 42,
+    "models": null,
+    "threshold_strategy": "youden",
+    "threshold_beta": 2.0,
+    "n_jobs": -1,
+    "make_plots": true,
+    "n_bootstrap": 1000,
+    "importance_repeats": 20
+  }
+}

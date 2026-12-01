@@ -1,0 +1,228 @@
+{
+  "disease": "diabetes",
+  "model": "svm",
+  "model_display_name": "SVM (RBF kernel)",
+  "threshold": 0.3812514486772576,
+  "threshold_strategy": "maximise Youden's J (sensitivity + specificity \u2212 1) on out-of-fold training predictions",
+  "dataset": {
+    "rows": 768,
+    "features": 8,
+    "positive_rate": 0.349,
+    "missing_cells": 652,
+    "train_rows": 614,
+    "test_rows": 154
+  },
+  "test": {
+    "at_tuned_threshold": {
+      "threshold": 0.3813,
+      "roc_auc": 0.8150000000000001,
+      "pr_auc": 0.6934927474824617,
+      "brier": 0.17044139226764862,
+      "accuracy": 0.7402597402597403,
+      "balanced_accuracy": 0.7318518518518519,
+      "precision": 0.6129032258064516,
+      "recall": 0.7037037037037037,
+      "specificity": 0.76,
+      "f1": 0.6551724137931034,
+      "mcc": 0.4511777625672017,
+      "confusion_matrix": {
+        "tn": 76,
+        "fp": 24,
+        "fn": 16,
+        "tp": 38
+      },
+      "n": 154
+    },
+    "at_0_5": {
+      "threshold": 0.5,
+      "roc_auc": 0.8150000000000001,
+      "pr_auc": 0.6934927474824617,
+      "brier": 0.17044139226764862,
+      "accuracy": 0.7012987012987013,
+      "balanced_accuracy": 0.6507407407407407,
+      "precision": 0.5909090909090909,
+      "recall": 0.48148148148148145,
+      "specificity": 0.82,
+      "f1": 0.5306122448979592,
+      "mcc": 0.31844529735483207,
+      "confusion_matrix": {
+        "tn": 82,
+        "fp": 18,
+        "fn": 28,
+        "tp": 26
+      },
+      "n": 154
+    },
+    "roc_auc_95ci": [
+      0.7460493654348637,
+      0.8762902270827528
+    ]
+  },
+  "cross_validation": {
+    "cv_roc_auc_mean": 0.8485589700996676,
+    "cv_roc_auc_std": 0.01040324748310454,
+    "cv_pr_auc_mean": 0.7479482249542674,
+    "cv_pr_auc_std": 0.04220682249816727,
+    "cv_f1_mean": 0.6546632529965863,
+    "cv_f1_std": 0.013717208725494654,
+    "cv_balanced_accuracy_mean": 0.7381575304540421,
+    "cv_balanced_accuracy_std": 0.009816325720622448,
+    "cv_brier_mean": 0.14971338086767502,
+    "cv_brier_std": 0.006185408611612579
+  },
+  "leaderboard": [
+    {
+      "model": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "cv_roc_auc_mean": 0.8452920819490586,
+      "cv_roc_auc_std": 0.012577184809347348,
+      "cv_pr_auc_mean": 0.7457184530687849,
+      "cv_pr_auc_std": 0.051365019993705,
+      "cv_f1_mean": 0.6764478864072891,
+      "cv_f1_std": 0.016021578419666838,
+      "cv_balanced_accuracy_mean": 0.7515102436323368,
+      "cv_balanced_accuracy_std": 0.012531075665683162,
+      "cv_brier_mean": 0.16030396096916247,
+      "cv_brier_std": 0.010644307854583935,
+      "test_roc_auc": 0.8096296296296296,
+      "best_params": {
+        "C": 0.09022004468565618,
+        "class_weight": "balanced"
+      },
+      "search_seconds": 0.4
+    },
+    {
+      "model": "svm",
+      "display_name": "SVM (RBF kernel)",
+      "cv_roc_auc_mean": 0.8485589700996676,
+      "cv_roc_auc_std": 0.01040324748310454,
+      "cv_pr_auc_mean": 0.7479482249542674,
+      "cv_pr_auc_std": 0.04220682249816727,
+      "cv_f1_mean": 0.6546632529965863,
+      "cv_f1_std": 0.013717208725494654,
+      "cv_balanced_accuracy_mean": 0.7381575304540421,
+      "cv_balanced_accuracy_std": 0.009816325720622448,
+      "cv_brier_mean": 0.14971338086767502,
+      "cv_brier_std": 0.006185408611612579,
+      "test_roc_auc": 0.8150000000000001,
+      "best_params": {
+        "estimator__C": 4.467752817973908,
+        "estimator__class_weight": "balanced",
+        "estimator__gamma": 0.005019072833961319
+      },
+      "search_seconds": 1.0
+    },
+    {
+      "model": "random_forest",
+      "display_name": "Random Forest",
+      "cv_roc_auc_mean": 0.8410506644518273,
+      "cv_roc_auc_std": 0.01921838790882828,
+      "cv_pr_auc_mean": 0.7409106990024485,
+      "cv_pr_auc_std": 0.042660378706517586,
+      "cv_f1_mean": 0.6159397566835613,
+      "cv_f1_std": 0.022263419524766556,
+      "cv_balanced_accuracy_mean": 0.7139451827242526,
+      "cv_balanced_accuracy_std": 0.014323303421131894,
+      "cv_brier_mean": 0.1555988169673324,
+      "cv_brier_std": 0.007973789514438157,
+      "test_roc_auc": 0.8066666666666668,
+      "best_params": {
+        "class_weight": null,
+        "max_depth": 4,
+        "max_features": "log2",
+        "min_samples_leaf": 9,
+        "n_estimators": 315
+      },
+      "search_seconds": 9.0
+    },
+    {
+      "model": "xgboost",
+      "display_name": "XGBoost",
+      "cv_roc_auc_mean": 0.8411780177187154,
+      "cv_roc_auc_std": 0.01044767343185456,
+      "cv_pr_auc_mean": 0.7401226548599186,
+      "cv_pr_auc_std": 0.048235402639030096,
+      "cv_f1_mean": 0.629292224433777,
+      "cv_f1_std": 0.023227977471271373,
+      "cv_balanced_accuracy_mean": 0.7201052048726467,
+      "cv_balanced_accuracy_std": 0.017224314912323783,
+      "cv_brier_mean": 0.15267471671104432,
+      "cv_brier_std": 0.005328173495515791,
+      "test_roc_auc": 0.8235185185185185,
+      "best_params": {
+        "colsample_bytree": 0.7351503172230192,
+        "gamma": 1.966846281789686,
+        "learning_rate": 0.03882505332013986,
+        "max_depth": 2,
+        "min_child_weight": 9,
+        "n_estimators": 223,
+        "reg_lambda": 0.3346542387875272,
+        "subsample": 0.8783251227163527
+      },
+      "search_seconds": 1.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "glucose",
+      "label": "Plasma glucose",
+      "importance_mean": 0.1462777777777778,
+      "importance_std": 0.028334295553741028
+    },
+    {
+      "feature": "bmi",
+      "label": "Body mass index",
+      "importance_mean": 0.02655555555555561,
+      "importance_std": 0.01220374585503877
+    },
+    {
+      "feature": "pregnancies",
+      "label": "Pregnancies",
+      "importance_mean": 0.023046296296296353,
+      "importance_std": 0.008345767472502175
+    },
+    {
+      "feature": "age",
+      "label": "Age",
+      "importance_mean": 0.013953703703703751,
+      "importance_std": 0.005571050921291869
+    },
+    {
+      "feature": "diabetes_pedigree",
+      "label": "Diabetes pedigree function",
+      "importance_mean": 0.013703703703703773,
+      "importance_std": 0.00928625693706752
+    },
+    {
+      "feature": "skin_thickness",
+      "label": "Triceps skinfold",
+      "importance_mean": 0.003194444444444522,
+      "importance_std": 0.0007048601608581057
+    },
+    {
+      "feature": "insulin",
+      "label": "Serum insulin",
+      "importance_mean": 0.0007037037037037619,
+      "importance_std": 0.0027471147103505485
+    },
+    {
+      "feature": "blood_pressure",
+      "label": "Diastolic blood pressure",
+      "importance_mean": -0.0026666666666666063,
+      "importance_std": 0.0012808604789474455
+    }
+  ],
+  "config": {
+    "n_iter": 40,
+    "cv_folds": 5,
+    "test_size": 0.2,
+    "random_state": 42,
+    "models": null,
+    "threshold_strategy": "youden",
+    "threshold_beta": 2.0,
+    "n_jobs": -1,
+    "make_plots": true,
+    "n_bootstrap": 1000,
+    "importance_repeats": 20
+  }
+}

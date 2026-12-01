@@ -1,0 +1,258 @@
+{
+  "disease": "heart_disease",
+  "model": "logistic_regression",
+  "model_display_name": "Logistic Regression",
+  "threshold": 0.4953274369068537,
+  "threshold_strategy": "maximise Youden's J (sensitivity + specificity \u2212 1) on out-of-fold training predictions",
+  "dataset": {
+    "rows": 303,
+    "features": 13,
+    "positive_rate": 0.4587,
+    "missing_cells": 6,
+    "train_rows": 242,
+    "test_rows": 61
+  },
+  "test": {
+    "at_tuned_threshold": {
+      "threshold": 0.4953,
+      "roc_auc": 0.9577922077922079,
+      "pr_auc": 0.9410495982608249,
+      "brier": 0.08808508975740156,
+      "accuracy": 0.8688524590163934,
+      "balanced_accuracy": 0.8733766233766234,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "specificity": 0.8181818181818182,
+      "f1": 0.8666666666666667,
+      "mcc": 0.7451421267603893,
+      "confusion_matrix": {
+        "tn": 27,
+        "fp": 6,
+        "fn": 2,
+        "tp": 26
+      },
+      "n": 61
+    },
+    "at_0_5": {
+      "threshold": 0.5,
+      "roc_auc": 0.9577922077922079,
+      "pr_auc": 0.9410495982608249,
+      "brier": 0.08808508975740156,
+      "accuracy": 0.8688524590163934,
+      "balanced_accuracy": 0.8733766233766234,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "specificity": 0.8181818181818182,
+      "f1": 0.8666666666666667,
+      "mcc": 0.7451421267603893,
+      "confusion_matrix": {
+        "tn": 27,
+        "fp": 6,
+        "fn": 2,
+        "tp": 26
+      },
+      "n": 61
+    },
+    "roc_auc_95ci": [
+      0.8967032967032967,
+      0.9956989247311828
+    ]
+  },
+  "cross_validation": {
+    "cv_roc_auc_mean": 0.9092615114354246,
+    "cv_roc_auc_std": 0.016899454479188402,
+    "cv_pr_auc_mean": 0.9034250913854874,
+    "cv_pr_auc_std": 0.025863902476240125,
+    "cv_f1_mean": 0.8341810854191829,
+    "cv_f1_std": 0.032497545867502954,
+    "cv_balanced_accuracy_mean": 0.8503952569169961,
+    "cv_balanced_accuracy_std": 0.027735159798831347,
+    "cv_brier_mean": 0.11974335526358408,
+    "cv_brier_std": 0.00921783044106058
+  },
+  "leaderboard": [
+    {
+      "model": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "cv_roc_auc_mean": 0.9092615114354246,
+      "cv_roc_auc_std": 0.016899454479188402,
+      "cv_pr_auc_mean": 0.9034250913854874,
+      "cv_pr_auc_std": 0.025863902476240125,
+      "cv_f1_mean": 0.8341810854191829,
+      "cv_f1_std": 0.032497545867502954,
+      "cv_balanced_accuracy_mean": 0.8503952569169961,
+      "cv_balanced_accuracy_std": 0.027735159798831347,
+      "cv_brier_mean": 0.11974335526358408,
+      "cv_brier_std": 0.00921783044106058,
+      "test_roc_auc": 0.9577922077922079,
+      "best_params": {
+        "C": 0.37253938395788866,
+        "class_weight": "balanced"
+      },
+      "search_seconds": 1.7
+    },
+    {
+      "model": "svm",
+      "display_name": "SVM (RBF kernel)",
+      "cv_roc_auc_mean": 0.9064339042599912,
+      "cv_roc_auc_std": 0.01993792315499933,
+      "cv_pr_auc_mean": 0.9067095487625452,
+      "cv_pr_auc_std": 0.02453664635074948,
+      "cv_f1_mean": 0.8067676767676767,
+      "cv_f1_std": 0.030396488877298775,
+      "cv_balanced_accuracy_mean": 0.825418060200669,
+      "cv_balanced_accuracy_std": 0.025932252276795503,
+      "cv_brier_mean": 0.12210192297104525,
+      "cv_brier_std": 0.010197109437125566,
+      "test_roc_auc": 0.9610389610389611,
+      "best_params": {
+        "estimator__C": 85.68869785189007,
+        "estimator__class_weight": null,
+        "estimator__gamma": 0.00015339162591163628
+      },
+      "search_seconds": 0.8
+    },
+    {
+      "model": "random_forest",
+      "display_name": "Random Forest",
+      "cv_roc_auc_mean": 0.9005968266837833,
+      "cv_roc_auc_std": 0.022309316600161982,
+      "cv_pr_auc_mean": 0.9011357841668508,
+      "cv_pr_auc_std": 0.02650778478805099,
+      "cv_f1_mean": 0.7878761740463867,
+      "cv_f1_std": 0.04037312671943291,
+      "cv_balanced_accuracy_mean": 0.8092789658007049,
+      "cv_balanced_accuracy_std": 0.03152497467744481,
+      "cv_brier_mean": 0.13581213023775432,
+      "cv_brier_std": 0.008462826160744084,
+      "test_roc_auc": 0.9502164502164502,
+      "best_params": {
+        "class_weight": "balanced_subsample",
+        "max_depth": 4,
+        "max_features": "sqrt",
+        "min_samples_leaf": 5,
+        "n_estimators": 430
+      },
+      "search_seconds": 7.5
+    },
+    {
+      "model": "xgboost",
+      "display_name": "XGBoost",
+      "cv_roc_auc_mean": 0.9034047273177708,
+      "cv_roc_auc_std": 0.02231945266659116,
+      "cv_pr_auc_mean": 0.9024950372955214,
+      "cv_pr_auc_std": 0.02621470499240037,
+      "cv_f1_mean": 0.807293231859691,
+      "cv_f1_std": 0.046486600919278365,
+      "cv_balanced_accuracy_mean": 0.8262598110424199,
+      "cv_balanced_accuracy_std": 0.037961162734879705,
+      "cv_brier_mean": 0.12308367490768432,
+      "cv_brier_std": 0.014302603042314139,
+      "test_roc_auc": 0.9512987012987012,
+      "best_params": {
+        "colsample_bytree": 0.6061695553391381,
+        "gamma": 0.36364993441420124,
+        "learning_rate": 0.018659959624904916,
+        "max_depth": 5,
+        "min_child_weight": 6,
+        "n_estimators": 352,
+        "reg_lambda": 0.19762189340280073,
+        "subsample": 0.7164916560792167
+      },
+      "search_seconds": 1.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "num_major_vessels",
+      "label": "Major vessels coloured",
+      "importance_mean": 0.09215367965367974,
+      "importance_std": 0.02651686318355419
+    },
+    {
+      "feature": "chest_pain_type",
+      "label": "Chest pain type",
+      "importance_mean": 0.031168831168831228,
+      "importance_std": 0.011077092278722068
+    },
+    {
+      "feature": "thalassemia",
+      "label": "Thallium stress test",
+      "importance_mean": 0.012445887445887493,
+      "importance_std": 0.008607128636681203
+    },
+    {
+      "feature": "max_heart_rate",
+      "label": "Max heart rate achieved",
+      "importance_mean": 0.010660173160173198,
+      "importance_std": 0.006923658477966281
+    },
+    {
+      "feature": "st_depression",
+      "label": "ST depression",
+      "importance_mean": 0.010551948051948118,
+      "importance_std": 0.0041617444361631475
+    },
+    {
+      "feature": "st_slope",
+      "label": "ST slope",
+      "importance_mean": 0.01001082251082257,
+      "importance_std": 0.007323210109506487
+    },
+    {
+      "feature": "exercise_angina",
+      "label": "Exercise-induced angina",
+      "importance_mean": 0.008549783549783585,
+      "importance_std": 0.0035052239698488146
+    },
+    {
+      "feature": "resting_bp",
+      "label": "Resting blood pressure",
+      "importance_mean": 0.006060606060606133,
+      "importance_std": 0.006173576059286465
+    },
+    {
+      "feature": "sex",
+      "label": "Sex",
+      "importance_mean": 0.002435064935064973,
+      "importance_std": 0.007315208784954414
+    },
+    {
+      "feature": "rest_ecg",
+      "label": "Resting ECG",
+      "importance_mean": 0.0014069264069264454,
+      "importance_std": 0.0032665342581789363
+    },
+    {
+      "feature": "age",
+      "label": "Age",
+      "importance_mean": 0.0004870129870129636,
+      "importance_std": 0.00125629726907401
+    },
+    {
+      "feature": "fasting_blood_sugar",
+      "label": "Fasting blood sugar",
+      "importance_mean": -0.0011904761904761973,
+      "importance_std": 0.0008989852665495592
+    },
+    {
+      "feature": "cholesterol",
+      "label": "Serum cholesterol",
+      "importance_mean": -0.0023268398268398217,
+      "importance_std": 0.002497984607702121
+    }
+  ],
+  "config": {
+    "n_iter": 40,
+    "cv_folds": 5,
+    "test_size": 0.2,
+    "random_state": 42,
+    "models": null,
+    "threshold_strategy": "youden",
+    "threshold_beta": 2.0,
+    "n_jobs": -1,
+    "make_plots": true,
+    "n_bootstrap": 1000,
+    "importance_repeats": 20
+  }
+}
