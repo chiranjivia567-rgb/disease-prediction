@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------------------
+# Secrets & local configuration — never commit these
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Tooling caches & coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+*.log
+
+# ---------------------------------------------------------------------------
+# Project artefacts
+# ---------------------------------------------------------------------------
+# Trained model binaries are build outputs (recreate with `make train`) and are
+# pickle files, which should never be loaded from untrusted sources.
+# Reports, metrics and figures ARE committed so results are visible on GitHub.
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# Ad-hoc prediction outputs
+scored*.csv
+predictions*.csv
+
+# ---------------------------------------------------------------------------
+# OS & editors
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

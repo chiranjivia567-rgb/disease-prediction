@@ -1,0 +1,11 @@
+# Normalise line endings so Windows and macOS/Linux contributors produce clean diffs.
+* text=auto eol=lf
+
+# Binary files
+*.png    binary
+*.joblib binary
+
+# GitHub language statistics: count the Python package, not the executed
+# notebook (embedded images) or generated reports.
+notebooks/*.ipynb linguist-documentation
+reports/**        linguist-generated
