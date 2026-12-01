@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    image: disease-prediction:latest
+    ports:
+      - "8000:8000"
+    environment:
+      DP_CORS_ORIGINS: "*"
+      DP_LOG_LEVEL: INFO
+    restart: unless-stopped
+    # Horizontal scaling: `docker compose up --scale api=3` behind a load balancer
+    # (remove the fixed host port mapping first).

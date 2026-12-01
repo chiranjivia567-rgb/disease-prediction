@@ -1,0 +1,14 @@
+.venv
+.git
+.github
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.ipynb_checkpoints
+models
+reports
+notebooks
+tests
+*.egg-info
+.DS_Store
